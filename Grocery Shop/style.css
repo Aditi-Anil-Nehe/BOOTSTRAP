@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    
+}
+.customShadowForText{
+    text-shadow: 2px 2px 2px black;
+}
+
+.nav-link{
+    font-size: 20px !important;
+}
+
+.customCatImg{
+    width: 150px !important;
+    height: 150px !important;
+}
+
+.CustomIcon{
+
+    display: inline-block;
+    display: flex;
+    justify-content: center;
+}
+.Icons{
+    margin-left: 40px;
+}
